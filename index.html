@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-theme="emerald">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Bloom is a calm, private smart budget planner: monthly budgets, bills and reminders, savings goals, SIP and life insurance planning, emergency fund and reports." />
+    <meta name="theme-color" content="#F3F8F4" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Bloom" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <title>Bloom · Smart Budget Planner</title>
+    <script>
+      // Apply the cached theme before first paint so Bloom never flashes the wrong palette.
+      (function () {
+        try {
+          var cached = localStorage.getItem('bloom-theme');
+          var allowed = ['emerald', 'ocean', 'lavender', 'rose', 'dark'];
+          if (cached && allowed.indexOf(cached) !== -1) {
+            document.documentElement.setAttribute('data-theme', cached);
+            var colors = {
+              emerald: '#F3F8F4',
+              ocean: '#F1F6FC',
+              lavender: '#F6F3FC',
+              rose: '#FCF3F6',
+              dark: '#0B1120'
+            };
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', colors[cached] || '#F3F8F4');
+          }
+        } catch (e) {
+          /* Private mode or blocked storage — the default theme still applies. */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="padding: 24px; font-family: system-ui, sans-serif">
+        Bloom needs JavaScript to run. Please enable it in your browser and reload this page.
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

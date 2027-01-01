@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output and caches
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+.vite/
+coverage/
+test-results/
+playwright-report/
+
+# Environment files (never commit real keys)
+.env
+.env.*
+!.env.example
+
+# Deployment tooling
+.netlify/
+
+# Local archives and working files
+downloads/
+video-analysis/
+
+# Editors and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

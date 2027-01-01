@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="Bloom">
+  <defs>
+    <linearGradient id="bloom-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#13A474"/>
+      <stop offset="1" stop-color="#0A6A4A"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="12" fill="url(#bloom-bg)"/>
+  <g fill="#ffffff" fill-opacity="0.94">
+    <ellipse cx="20" cy="11.4" rx="4.4" ry="6.8"/>
+    <ellipse cx="20" cy="11.4" rx="4.4" ry="6.8" transform="rotate(72 20 20)"/>
+    <ellipse cx="20" cy="11.4" rx="4.4" ry="6.8" transform="rotate(144 20 20)"/>
+    <ellipse cx="20" cy="11.4" rx="4.4" ry="6.8" transform="rotate(216 20 20)"/>
+    <ellipse cx="20" cy="11.4" rx="4.4" ry="6.8" transform="rotate(288 20 20)"/>
+  </g>
+  <circle cx="20" cy="20" r="3.7" fill="#FFD166"/>
+</svg>
