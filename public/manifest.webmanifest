@@ -1,0 +1,33 @@
+{
+  "name": "Bloom — Smart Budget Planner",
+  "short_name": "Bloom",
+  "description": "A calm, private personal finance planner: budgets, bills and reminders, savings goals, SIP and life insurance planning, emergency fund, and reports. Powered by VETRIQ Digital.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0B7F58",
+  "background_color": "#F3F8F4",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

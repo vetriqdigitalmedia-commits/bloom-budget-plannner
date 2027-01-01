@@ -1,0 +1,14 @@
+/* Bloom — Smart Budget Planner
+   Global stylesheet entry. Order matters: tokens → base → shared components →
+   app shell → charts → gate/setup screens → pages → settings/reports →
+   responsive + print overrides. */
+
+@import './styles/tokens.css';
+@import './styles/base.css';
+@import './styles/components.css';
+@import './styles/shell.css';
+@import './styles/charts.css';
+@import './styles/gate.css';
+@import './styles/pages.css';
+@import './styles/settings-reports.css';
+@import './styles/responsive.css';
